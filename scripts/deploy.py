@@ -108,7 +108,7 @@ class Api:
     def call(self, method: str, path: str, body=None, content_type="application/json", raw=False):
         url = self.base + path
         data = None
-        # Cloudflare in front of make.com refuses Python's default user agent, so name the tool.
+        # The edge network in front of make.com refuses Python's default user agent, so name the tool.
         headers = {
             "Authorization": f"Token {self._token}",
             "Accept": "application/json, text/*, image/png",
